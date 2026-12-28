@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://vilab.be/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vilab.be/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vilab.be/en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vilab.be/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilab.be/"/>
+  </url>
+  <url>
+    <loc>https://vilab.be/en.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vilab.be/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vilab.be/en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vilab.be/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilab.be/"/>
+  </url>
+  <url>
+    <loc>https://vilab.be/fr.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vilab.be/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vilab.be/en.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://vilab.be/fr.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vilab.be/"/>
+  </url>
+  <url><loc>https://vilab.be/ban-chap-hanh.html</loc></url>
+  <url><loc>https://vilab.be/hoat-dong.html</loc></url>
+  <url><loc>https://vilab.be/thanh-vien.html</loc></url>
+  <url><loc>https://vilab.be/dieu-le.html</loc></url>
+  <url><loc>https://vilab.be/tin-tuc.html</loc></url>
+  <url><loc>https://vilab.be/chuong-trinh.html</loc></url>
+  <url>
+    <loc>https://vilab.be/hoi-thao.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vilab.be/hoi-thao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vilab.be/workshop-en.html"/>
+  </url>
+  <url>
+    <loc>https://vilab.be/workshop-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://vilab.be/hoi-thao.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vilab.be/workshop-en.html"/>
+  </url>
+</urlset>
